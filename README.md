@@ -16,9 +16,7 @@
 
 <p align="center">
   <em>
-    i block + hide freely. if you've said or done something i don't like,</br> or if you
-    make me or my friends uncomfortable</br> you will be blocked
-    without hesitation. if i have one of</br>your friends blocked,
+    i block + hide freely.</br>if i have you or one of</br>your friends blocked,
     do not attempt to contact me asking about it.</br>
     boundaries exist for a reason, thank you.
   </em>
