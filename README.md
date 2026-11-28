@@ -12,13 +12,17 @@
 
 <p align="right">
   <strong>profiction (proshippers, darkshippers,</br> comshippers), “fujoshi/himedanshi”, ao3 users,</br> bill cipher apologists, kins, or shippers</br> DNI under any circumstances.</strong></p>
+<p align="right">
 
+</p>
 
 <p align="center">
   <em>
     i block + hide freely and permanently.</br>if i have you or one of your friends blocked, do not attempt to</br>contact me asking about it. boundaries exist</br>for a reason, thank you.
   </em>
 </p>
+
+
 
 <p align="center">
   ★ <a href="https://stanfordpines.atabook.org/">atabook</a> ★
