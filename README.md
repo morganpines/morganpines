@@ -16,7 +16,7 @@
 
 <p align="center">
   <em>
-    i block + hide freely and permanently.</br>if i have you or one of your friends blocked, do not attempt to</br>contact me asking about it. boundaries exist for a reason,</br>thank you.
+    i block + hide freely and permanently.</br>if i have you or one of your friends blocked, do not attempt to</br>contact me asking about it. boundaries exist</br>for a reason,</br>thank you.
   </em>
 </p>
 
