@@ -15,7 +15,7 @@
 </p>
 
 <p align="right">
-  <strong>profiction (proshippers, darkshippers, comshippers), “fujoshi/himedanshi”, ao3 users, bill cipher apologists, kins, or shippers DNI under any circumstances.</strong></p>
+  <strong>profiction (proshippers, darkshippers,</br> comshippers), “fujoshi/himedanshi”, ao3 users, bill cipher apologists,</br>kins, or shippers DNI under any circumstances.</strong></p>
 
 
 <p align="center">
