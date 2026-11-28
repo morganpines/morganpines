@@ -10,12 +10,8 @@
 
 </br>
 
-<p align="left">
-  i'm not as active as i used to be, but if you're a chill person,</br>feel free to stop by and say hello.
-</p>
-
 <p align="right">
-  <strong>profiction (proshippers, darkshippers,</br> comshippers), “fujoshi/himedanshi”, ao3 users,</br> bill cipher apologists,</br>kins, or shippers DNI under any circumstances.</strong></p>
+  <strong>profiction (proshippers, darkshippers,</br> comshippers), “fujoshi/himedanshi”, ao3 users,</br> bill cipher apologists, kins, or shippers</br> DNI under any circumstances.</strong></p>
 
 
 <p align="center">
