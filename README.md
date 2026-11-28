@@ -15,7 +15,7 @@
 </p>
 
 <p align="right">
-  <strong>certain types of gravity falls fans</br>are NOT welcome here. this includes</br>any bill shippers, apologists or “kins”</br>& anyone who considers themselves “profiction.”</br>anyone else i consider problematic, questionable,</br>or dangerous will be blocked.</strong></p>
+  <strong>profiction (proshippers, darkshippers, comshippers), “fujoshi/himedanshi”, ao3 users, bill cipher apologists, kins, or shippers DNI under any circumstances.</strong></p>
 
 
 <p align="center">
